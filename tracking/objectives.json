@@ -1,0 +1,402 @@
+[
+  {
+    "id": "D1.1",
+    "domain": 1,
+    "week": "W1",
+    "mode": "theory-only",
+    "text": "Describe the purpose and benefits of version control",
+    "labs": []
+  },
+  {
+    "id": "D1.2",
+    "domain": 1,
+    "week": "W1",
+    "mode": "theory-only",
+    "text": "Explain the difference between Git and GitHub",
+    "labs": []
+  },
+  {
+    "id": "D1.3",
+    "domain": 1,
+    "week": "W1",
+    "mode": "theory-only",
+    "text": "Identify key Git concepts such as repositories, commits, and branches",
+    "labs": []
+  },
+  {
+    "id": "D1.4",
+    "domain": 1,
+    "week": "W1",
+    "mode": "hands-on",
+    "text": "Describe GitHub accounts, organizations, and enterprise options",
+    "labs": [
+      "Compare plans on github.com/pricing",
+      "Note GHEC vs GHES vs GHE.com data residency"
+    ]
+  },
+  {
+    "id": "D1.5",
+    "domain": 1,
+    "week": "W1",
+    "mode": "hands-on",
+    "text": "Explain the GitHub Flow for collaboration",
+    "labs": [
+      "Run one full flow in gh900-lab: branch, commit, PR, merge, delete branch"
+    ]
+  },
+  {
+    "id": "D1.6",
+    "domain": 1,
+    "week": "W1",
+    "mode": "hands-on",
+    "text": "Identify uses of Markdown for clear communication in issues and pull requests",
+    "labs": [
+      "Use the formatting toolbar",
+      "Use a task list, a mention and an HTML comment",
+      "Try slash commands in a comment"
+    ]
+  },
+  {
+    "id": "D1.7",
+    "domain": 1,
+    "week": "W1",
+    "mode": "hands-on",
+    "text": "Recognize when to use GitHub Desktop and GitHub Mobile",
+    "labs": [
+      "Clone and commit with GitHub Desktop",
+      "Install GitHub Mobile and set notification preferences"
+    ]
+  },
+  {
+    "id": "D2.1",
+    "domain": 2,
+    "week": "W2",
+    "mode": "hands-on",
+    "text": "Describe the structure and key files of a GitHub repository (README, LICENSE, CONTRIBUTING, CODEOWNERS, SECURITY)",
+    "labs": [
+      "Add LICENSE via the license template",
+      "Add CONTRIBUTING.md, CODEOWNERS and SECURITY.md",
+      "Check Insights → Community standards"
+    ]
+  },
+  {
+    "id": "D2.2",
+    "domain": 2,
+    "week": "W2",
+    "mode": "hands-on",
+    "text": "Identify how to create, organize, and maintain repositories using templates and branches.",
+    "labs": [
+      "Mark the repo as template, create and delete a repo from it",
+      "Rename a branch"
+    ]
+  },
+  {
+    "id": "D2.3",
+    "domain": 2,
+    "week": "W2",
+    "mode": "hands-on",
+    "text": "Explain how to add and manage files within a repository",
+    "labs": [
+      "Upload, edit, move and delete a file in the web UI"
+    ]
+  },
+  {
+    "id": "D2.4",
+    "domain": 2,
+    "week": "W2",
+    "mode": "hands-on",
+    "text": "Describe repository insights, stars, feature previews, repository metrics dashboards, and dependency insights for improved visibility",
+    "labs": [
+      "Walk the Insights tabs (Pulse, Contributors, Traffic, Dependency graph)",
+      "Star a repo and create a star list",
+      "Open Feature preview"
+    ]
+  },
+  {
+    "id": "D2.5",
+    "domain": 2,
+    "week": "W2",
+    "mode": "theory-only",
+    "text": "Recognize best practices for repository maintenance and collaboration",
+    "labs": []
+  },
+  {
+    "id": "D3.1",
+    "domain": 3,
+    "week": "W2",
+    "mode": "hands-on",
+    "text": "Describe how to use issues, pull requests, and discussions for collaboration",
+    "labs": [
+      "Enable Discussions, create a Q&A and mark an answer",
+      "Convert a discussion to an issue",
+      "Pin an issue",
+      "Open a draft PR and review its tabs"
+    ]
+  },
+  {
+    "id": "D3.2",
+    "domain": 3,
+    "week": "W2",
+    "mode": "hands-on",
+    "text": "Explain how to link pull requests to issues and manage templates, filters, and assignments",
+    "labs": [
+      "Close an issue via `Closes #n`",
+      "Create a branch from an issue",
+      "Add an issue template (.md) and an issue form (.yml)",
+      "Filter with `is:open label:domain-3 assignee:@me`"
+    ]
+  },
+  {
+    "id": "D3.3",
+    "domain": 3,
+    "week": "W3",
+    "mode": "hands-on",
+    "text": "Identify the purpose of notifications and how to configure them for workflow management",
+    "labs": [
+      "Set a custom watch",
+      "Subscribe to a thread",
+      "Filter the inbox by `reason:mention`"
+    ]
+  },
+  {
+    "id": "D3.4",
+    "domain": 3,
+    "week": "W3",
+    "mode": "hands-on",
+    "text": "Describe how to use Gists, Wikis, and GitHub Pages to document and share information",
+    "labs": [
+      "Create a public and a secret gist, fork and clone one",
+      "Create, edit and delete a wiki page",
+      "Publish `site/` with GitHub Pages"
+    ]
+  },
+  {
+    "id": "D4.1",
+    "domain": 4,
+    "week": "W4",
+    "mode": "hands-on",
+    "text": "Describe the purpose and capabilities of GitHub Actions",
+    "labs": [
+      "Add a workflow on push and workflow_dispatch",
+      "Find an action in the Marketplace"
+    ]
+  },
+  {
+    "id": "D4.2",
+    "domain": 4,
+    "week": "W4",
+    "mode": "hands-on",
+    "text": "Identify how GitHub Copilot assists with AI-powered code suggestions, including Copilot agents, Agent Mode, and multi‑model support",
+    "labs": [
+      "Use Copilot Chat on github.com with the model picker",
+      "Try Agent Mode in VS Code",
+      "Note what Copilot Free does not include"
+    ]
+  },
+  {
+    "id": "D4.3",
+    "domain": 4,
+    "week": "W4",
+    "mode": "theory-only",
+    "text": "Explain the differences between GitHub Copilot for Individuals, Business, and Enterprise",
+    "labs": []
+  },
+  {
+    "id": "D4.4",
+    "domain": 4,
+    "week": "W4",
+    "mode": "hands-on",
+    "text": "Describe GitHub Codespaces and how to set up, customize, and use dev containers",
+    "labs": [
+      "Start a codespace",
+      "Add `.devcontainer/devcontainer.json` and rebuild",
+      "Stop and delete the codespace (lifecycle)",
+      "Share a deep link"
+    ]
+  },
+  {
+    "id": "D4.5",
+    "domain": 4,
+    "week": "W4",
+    "mode": "hands-on",
+    "text": "Explain when to use the github.dev editor and how it differs from Codespaces",
+    "labs": [
+      "Open the repo with `.` and compare it to the codespace"
+    ]
+  },
+  {
+    "id": "D5.1",
+    "domain": 5,
+    "week": "W3",
+    "mode": "hands-on",
+    "text": "Describe GitHub Projects and layout options",
+    "labs": [
+      "Add Board, Table and Roadmap views to \"GH-900 Study\""
+    ]
+  },
+  {
+    "id": "D5.2",
+    "domain": 5,
+    "week": "W3",
+    "mode": "hands-on",
+    "text": "Explain how to configure projects, labels, milestones, and workflows",
+    "labs": [
+      "Enable built-in workflows (auto-add, closed → Done)",
+      "Edit a label",
+      "Check milestone progress"
+    ]
+  },
+  {
+    "id": "D5.3",
+    "domain": 5,
+    "week": "W3",
+    "mode": "hands-on",
+    "text": "Identify how to use saved replies and assignees to streamline communication",
+    "labs": [
+      "Create and use a saved reply",
+      "Assign yourself"
+    ]
+  },
+  {
+    "id": "D5.4",
+    "domain": 5,
+    "week": "W3",
+    "mode": "hands-on",
+    "text": "Describe how project insights can be used to track progress and productivity",
+    "labs": [
+      "Create an Insights chart by status"
+    ]
+  },
+  {
+    "id": "D6.1",
+    "domain": 6,
+    "week": "W5",
+    "mode": "hands-on",
+    "text": "Describe how to secure accounts with two-factor authentication (2FA) and passkeys",
+    "labs": [
+      "Check 2FA and add a passkey",
+      "Require 2FA in org settings"
+    ]
+  },
+  {
+    "id": "D6.2",
+    "domain": 6,
+    "week": "W5",
+    "mode": "hands-on",
+    "text": "Identify access permissions and roles for repositories and organizations",
+    "labs": [
+      "Review org roles and repo roles (read/triage/write/maintain/admin) in settings"
+    ]
+  },
+  {
+    "id": "D6.3",
+    "domain": 6,
+    "week": "W5",
+    "mode": "theory-only",
+    "text": "Explain the purpose of Enterprise Managed Users (EMUs) and organization-wide Copilot policy management",
+    "labs": []
+  },
+  {
+    "id": "D6.4",
+    "domain": 6,
+    "week": "W5",
+    "mode": "hands-on",
+    "text": "Describe repository privacy options, visibility settings, and branch protection rules",
+    "labs": [
+      "Protect `main` (require PR)",
+      "Add a ruleset",
+      "Review the Security tab and visibility settings (do not change visibility)"
+    ]
+  },
+  {
+    "id": "D6.5",
+    "domain": 6,
+    "week": "W5",
+    "mode": "hands-on",
+    "text": "Recognize how to manage organization settings, teams, and roles",
+    "labs": [
+      "Create team `lab-maintainers` and use it in CODEOWNERS",
+      "Toggle repo features (wiki, issues, projects)"
+    ]
+  },
+  {
+    "id": "D7.1",
+    "domain": 7,
+    "week": "W5",
+    "mode": "hands-on",
+    "text": "Describe the benefits of open source and GitHub Sponsors",
+    "labs": [
+      "Browse GitHub Sponsors",
+      "Add `.github/FUNDING.yml`"
+    ]
+  },
+  {
+    "id": "D7.2",
+    "domain": 7,
+    "week": "W5",
+    "mode": "theory-only",
+    "text": "Explain how GitHub supports and advances open-source projects.",
+    "labs": []
+  },
+  {
+    "id": "D7.3",
+    "domain": 7,
+    "week": "W5",
+    "mode": "hands-on",
+    "text": "Identify how to follow users and organizations to stay informed about activity.",
+    "labs": [
+      "Follow an org and check the feed"
+    ]
+  },
+  {
+    "id": "D7.4",
+    "domain": 7,
+    "week": "W5",
+    "mode": "hands-on",
+    "text": "Describe the GitHub Marketplace and its purpose.",
+    "labs": [
+      "Find one action and one app in the Marketplace"
+    ]
+  },
+  {
+    "id": "D7.5",
+    "domain": 7,
+    "week": "W5",
+    "mode": "theory-only",
+    "text": "Explain how InnerSource applies open-source principles within organizations.",
+    "labs": []
+  },
+  {
+    "id": "D7.6",
+    "domain": 7,
+    "week": "W5",
+    "mode": "hands-on",
+    "text": "Recognize when to use forks, templates, and discoverable repositories to promote collaboration.",
+    "labs": [
+      "Fork a public repo and sync it",
+      "Add topics to gh900-lab"
+    ]
+  },
+  {
+    "id": "X.1",
+    "domain": null,
+    "week": "W1",
+    "mode": "practice",
+    "text": "Book the GH-900 exam (Pearson VUE, KW 2/3 2027)",
+    "labs": [
+      "Pick a date",
+      "Book via the Microsoft Learn profile"
+    ]
+  },
+  {
+    "id": "X.2",
+    "domain": null,
+    "week": "W6",
+    "mode": "practice",
+    "text": "Practice assessment and error log",
+    "labs": [
+      "Do the practice questions",
+      "Work through the error log"
+    ]
+  }
+]
