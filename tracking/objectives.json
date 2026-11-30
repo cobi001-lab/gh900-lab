@@ -204,6 +204,7 @@
     "text": "Describe the purpose and capabilities of GitHub Actions",
     "labs": [
       "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 15",
+      "Read `.github/workflows/check-readme-links.yml` in timothywarner-org/githubfoundations before writing your own",
       "Add a workflow on push and workflow_dispatch",
       "Find an action in the Marketplace"
     ]
@@ -431,6 +432,7 @@
     "text": "Recognize when to use forks, templates, and discoverable repositories to promote collaboration.",
     "labs": [
       "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 25",
+      "Fork timothywarner-org/githubfoundations into cobi001-lab and use \"Sync fork\" later",
       "Fork a public repo and sync it",
       "Add topics to gh900-lab"
     ]
