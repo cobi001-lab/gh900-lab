@@ -5,7 +5,10 @@
     "week": "W1",
     "mode": "theory-only",
     "text": "Describe the purpose and benefits of version control",
-    "labs": []
+    "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 1",
+      "Read the docs and write theory notes"
+    ]
   },
   {
     "id": "D1.2",
@@ -13,7 +16,10 @@
     "week": "W1",
     "mode": "theory-only",
     "text": "Explain the difference between Git and GitHub",
-    "labs": []
+    "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 1",
+      "Read the docs and write theory notes"
+    ]
   },
   {
     "id": "D1.3",
@@ -21,7 +27,10 @@
     "week": "W1",
     "mode": "theory-only",
     "text": "Identify key Git concepts such as repositories, commits, and branches",
-    "labs": []
+    "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 2",
+      "Read the docs and write theory notes"
+    ]
   },
   {
     "id": "D1.4",
@@ -30,6 +39,7 @@
     "mode": "hands-on",
     "text": "Describe GitHub accounts, organizations, and enterprise options",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 3",
       "Compare plans on github.com/pricing",
       "Note GHEC vs GHES vs GHE.com data residency"
     ]
@@ -41,6 +51,7 @@
     "mode": "hands-on",
     "text": "Explain the GitHub Flow for collaboration",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 2",
       "Run one full flow in gh900-lab: branch, commit, PR, merge, delete branch"
     ]
   },
@@ -51,6 +62,7 @@
     "mode": "hands-on",
     "text": "Identify uses of Markdown for clear communication in issues and pull requests",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 4",
       "Use the formatting toolbar",
       "Use a task list, a mention and an HTML comment",
       "Try slash commands in a comment"
@@ -63,6 +75,7 @@
     "mode": "hands-on",
     "text": "Recognize when to use GitHub Desktop and GitHub Mobile",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 5",
       "Clone and commit with GitHub Desktop",
       "Install GitHub Mobile and set notification preferences"
     ]
@@ -74,6 +87,8 @@
     "mode": "hands-on",
     "text": "Describe the structure and key files of a GitHub repository (README, LICENSE, CONTRIBUTING, CODEOWNERS, SECURITY)",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 6",
+      "Not covered by the course: SECURITY file (see MS Learn and docs)",
       "Add LICENSE via the license template",
       "Add CONTRIBUTING.md, CODEOWNERS and SECURITY.md",
       "Check Insights → Community standards"
@@ -86,6 +101,7 @@
     "mode": "hands-on",
     "text": "Identify how to create, organize, and maintain repositories using templates and branches.",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lessons 6, 7",
       "Mark the repo as template, create and delete a repo from it",
       "Rename a branch"
     ]
@@ -97,6 +113,7 @@
     "mode": "hands-on",
     "text": "Explain how to add and manage files within a repository",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 7",
       "Upload, edit, move and delete a file in the web UI"
     ]
   },
@@ -107,6 +124,8 @@
     "mode": "hands-on",
     "text": "Describe repository insights, stars, feature previews, repository metrics dashboards, and dependency insights for improved visibility",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 7",
+      "Not covered by the course: repository metrics dashboards and dependency insights (see MS Learn and docs)",
       "Walk the Insights tabs (Pulse, Contributors, Traffic, Dependency graph)",
       "Star a repo and create a star list",
       "Open Feature preview"
@@ -118,7 +137,10 @@
     "week": "W2",
     "mode": "theory-only",
     "text": "Recognize best practices for repository maintenance and collaboration",
-    "labs": []
+    "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 6",
+      "Read the docs and write theory notes"
+    ]
   },
   {
     "id": "D3.1",
@@ -127,6 +149,7 @@
     "mode": "hands-on",
     "text": "Describe how to use issues, pull requests, and discussions for collaboration",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lessons 8, 10, 11, 12",
       "Enable Discussions, create a Q&A and mark an answer",
       "Convert a discussion to an issue",
       "Pin an issue",
@@ -140,6 +163,7 @@
     "mode": "hands-on",
     "text": "Explain how to link pull requests to issues and manage templates, filters, and assignments",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lessons 8, 9",
       "Close an issue via `Closes #n`",
       "Create a branch from an issue",
       "Add an issue template (.md) and an issue form (.yml)",
@@ -153,6 +177,7 @@
     "mode": "hands-on",
     "text": "Identify the purpose of notifications and how to configure them for workflow management",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 13",
       "Set a custom watch",
       "Subscribe to a thread",
       "Filter the inbox by `reason:mention`"
@@ -165,6 +190,7 @@
     "mode": "hands-on",
     "text": "Describe how to use Gists, Wikis, and GitHub Pages to document and share information",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 14",
       "Create a public and a secret gist, fork and clone one",
       "Create, edit and delete a wiki page",
       "Publish `site/` with GitHub Pages"
@@ -177,6 +203,7 @@
     "mode": "hands-on",
     "text": "Describe the purpose and capabilities of GitHub Actions",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 15",
       "Add a workflow on push and workflow_dispatch",
       "Find an action in the Marketplace"
     ]
@@ -188,6 +215,8 @@
     "mode": "hands-on",
     "text": "Identify how GitHub Copilot assists with AI-powered code suggestions, including Copilot agents, Agent Mode, and multi‑model support",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 16",
+      "Not covered by the course: Copilot agents, Agent Mode and multi-model support (see MS Learn and docs)",
       "Use Copilot Chat on github.com with the model picker",
       "Try Agent Mode in VS Code",
       "Note what Copilot Free does not include"
@@ -199,7 +228,11 @@
     "week": "W4",
     "mode": "theory-only",
     "text": "Explain the differences between GitHub Copilot for Individuals, Business, and Enterprise",
-    "labs": []
+    "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 16",
+      "Not covered by the course: Copilot Enterprise and the current plan names (Free, Pro, Pro+) (see MS Learn and docs)",
+      "Read the docs and write theory notes"
+    ]
   },
   {
     "id": "D4.4",
@@ -208,6 +241,7 @@
     "mode": "hands-on",
     "text": "Describe GitHub Codespaces and how to set up, customize, and use dev containers",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lessons 17, 18",
       "Start a codespace",
       "Add `.devcontainer/devcontainer.json` and rebuild",
       "Stop and delete the codespace (lifecycle)",
@@ -221,6 +255,7 @@
     "mode": "hands-on",
     "text": "Explain when to use the github.dev editor and how it differs from Codespaces",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 18",
       "Open the repo with `.` and compare it to the codespace"
     ]
   },
@@ -231,6 +266,7 @@
     "mode": "hands-on",
     "text": "Describe GitHub Projects and layout options",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 19",
       "Add Board, Table and Roadmap views to \"GH-900 Study\""
     ]
   },
@@ -241,6 +277,7 @@
     "mode": "hands-on",
     "text": "Explain how to configure projects, labels, milestones, and workflows",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lessons 19, 20",
       "Enable built-in workflows (auto-add, closed → Done)",
       "Edit a label",
       "Check milestone progress"
@@ -253,6 +290,7 @@
     "mode": "hands-on",
     "text": "Identify how to use saved replies and assignees to streamline communication",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 20",
       "Create and use a saved reply",
       "Assign yourself"
     ]
@@ -264,6 +302,7 @@
     "mode": "hands-on",
     "text": "Describe how project insights can be used to track progress and productivity",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 20",
       "Create an Insights chart by status"
     ]
   },
@@ -274,6 +313,8 @@
     "mode": "hands-on",
     "text": "Describe how to secure accounts with two-factor authentication (2FA) and passkeys",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 21",
+      "Not covered by the course: passkeys (see MS Learn and docs)",
       "Check 2FA and add a passkey",
       "Require 2FA in org settings"
     ]
@@ -285,6 +326,7 @@
     "mode": "hands-on",
     "text": "Identify access permissions and roles for repositories and organizations",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lessons 21, 22, 23",
       "Review org roles and repo roles (read/triage/write/maintain/admin) in settings"
     ]
   },
@@ -294,7 +336,11 @@
     "week": "W5",
     "mode": "theory-only",
     "text": "Explain the purpose of Enterprise Managed Users (EMUs) and organization-wide Copilot policy management",
-    "labs": []
+    "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 21",
+      "Not covered by the course: organization-wide Copilot policy management (see MS Learn and docs)",
+      "Read the docs and write theory notes"
+    ]
   },
   {
     "id": "D6.4",
@@ -303,6 +349,7 @@
     "mode": "hands-on",
     "text": "Describe repository privacy options, visibility settings, and branch protection rules",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lessons 22, 23",
       "Protect `main` (require PR)",
       "Add a ruleset",
       "Review the Security tab and visibility settings (do not change visibility)"
@@ -315,6 +362,7 @@
     "mode": "hands-on",
     "text": "Recognize how to manage organization settings, teams, and roles",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 23",
       "Create team `lab-maintainers` and use it in CODEOWNERS",
       "Toggle repo features (wiki, issues, projects)"
     ]
@@ -326,6 +374,7 @@
     "mode": "hands-on",
     "text": "Describe the benefits of open source and GitHub Sponsors",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 24",
       "Browse GitHub Sponsors",
       "Add `.github/FUNDING.yml`"
     ]
@@ -336,7 +385,10 @@
     "week": "W5",
     "mode": "theory-only",
     "text": "Explain how GitHub supports and advances open-source projects.",
-    "labs": []
+    "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 24",
+      "Read the docs and write theory notes"
+    ]
   },
   {
     "id": "D7.3",
@@ -345,6 +397,7 @@
     "mode": "hands-on",
     "text": "Identify how to follow users and organizations to stay informed about activity.",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 24",
       "Follow an org and check the feed"
     ]
   },
@@ -355,6 +408,7 @@
     "mode": "hands-on",
     "text": "Describe the GitHub Marketplace and its purpose.",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 24",
       "Find one action and one app in the Marketplace"
     ]
   },
@@ -364,7 +418,10 @@
     "week": "W5",
     "mode": "theory-only",
     "text": "Explain how InnerSource applies open-source principles within organizations.",
-    "labs": []
+    "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 25",
+      "Read the docs and write theory notes"
+    ]
   },
   {
     "id": "D7.6",
@@ -373,6 +430,7 @@
     "mode": "hands-on",
     "text": "Recognize when to use forks, templates, and discoverable repositories to promote collaboration.",
     "labs": [
+      "Watch LinkedIn Learning \"GitHub Foundations Cert Prep\" lesson 25",
       "Fork a public repo and sync it",
       "Add topics to gh900-lab"
     ]
